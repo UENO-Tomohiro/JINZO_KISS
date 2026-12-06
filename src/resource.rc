@@ -1,0 +1,301 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// “ú–{Œê resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
+#ifdef _WIN32
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+#pragma code_page(932)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAIN_H_MENU MENU DISCARDABLE 
+BEGIN
+    POPUP "File"
+    BEGIN
+        MENUITEM "Select Folder",               IDM_TREE
+        MENUITEM SEPARATOR
+        MENUITEM "End",                         IDM_EXIT
+    END
+    POPUP "Set"
+    BEGIN
+        MENUITEM "0",                           IDM_SET_0
+        MENUITEM "1",                           IDM_SET_1
+        MENUITEM "2",                           IDM_SET_2
+        MENUITEM "3",                           IDM_SET_3
+        MENUITEM "4",                           IDM_SET_4
+        MENUITEM "5",                           IDM_SET_5
+        MENUITEM "6",                           IDM_SET_6
+        MENUITEM "7",                           IDM_SET_7
+        MENUITEM "8",                           IDM_SET_8
+        MENUITEM "9",                           IDM_SET_9
+    END
+    POPUP "View"
+    BEGIN
+        MENUITEM "OverView",                    IDM_VIEW
+    END
+    POPUP "Back"
+    BEGIN
+        MENUITEM "Original",                    IDM_BG_ORIGINAL
+        MENUITEM "Black",                       IDM_BG_BLACK
+        MENUITEM "DGray",                       IDM_BG_DGRAY
+        MENUITEM "LGray",                       IDM_BG_LGRAY
+        MENUITEM "White",                       IDM_BG_WHITE
+    END
+END
+
+IDR_MAIN_MENU MENU DISCARDABLE 
+BEGIN
+    POPUP "File"
+    BEGIN
+        MENUITEM "Select Folder",               IDM_TREE
+        MENUITEM SEPARATOR
+        MENUITEM "End",                         IDM_EXIT
+    END
+    POPUP "Set"
+    BEGIN
+        MENUITEM "0",                           IDM_SET_0
+        MENUITEM "1",                           IDM_SET_1
+        MENUITEM "2",                           IDM_SET_2
+        MENUITEM "3",                           IDM_SET_3
+        MENUITEM "4",                           IDM_SET_4
+        MENUITEM "5",                           IDM_SET_5
+        MENUITEM "6",                           IDM_SET_6
+        MENUITEM "7",                           IDM_SET_7
+        MENUITEM "8",                           IDM_SET_8
+        MENUITEM "9",                           IDM_SET_9
+    END
+    POPUP "View"
+    BEGIN
+        MENUITEM "OverView",                    IDM_VIEW
+    END
+    POPUP "Back"
+    BEGIN
+        MENUITEM "Original",                    IDM_BG_ORIGINAL
+        MENUITEM "Black",                       IDM_BG_BLACK
+        MENUITEM "DGray",                       IDM_BG_DGRAY
+        MENUITEM "LGray",                       IDM_BG_LGRAY
+        MENUITEM "White",                       IDM_BG_WHITE
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_ABOUT_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 117
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 70
+        HORZGUIDE, 56
+        HORZGUIDE, 63
+    END
+
+    IDD_TREE_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 126
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 177
+    END
+
+    IDD_TREE_H_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 231
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 115
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_MAIN_ICON           ICON    DISCARDABLE     "main.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUT_DIALOG DIALOG DISCARDABLE  0, 0, 123, 77
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Version Info"
+FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,36,56,50,14
+    LTEXT           "JINZO KISS",IDC_STATIC,43,14,75,10
+    LTEXT           "Copyright (C) 1999 Tomohiro Ueno",IDC_STATIC,12,41,106,
+                    10
+    LTEXT           "Version 0.03",IDC_STATIC,50,25,59,10
+    ICON            IDI_MAIN_ICON,IDC_STATIC,10,10,20,20
+END
+
+IDD_TREE_DIALOG DIALOG DISCARDABLE  0, 0, 134, 185
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Select Folder"
+FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+BEGIN
+    CONTROL         "Tree1",IDC_DIRTREE,"SysTreeView32",TVS_HASBUTTONS | 
+                    TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_SHOWSELALWAYS | 
+                    WS_BORDER | WS_TABSTOP,7,7,119,110
+    LISTBOX         IDC_DIRFILE,7,118,119,59,LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_TREE_H_DIALOG DIALOG DISCARDABLE  0, 0, 239, 123
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Select Folder"
+FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+BEGIN
+    CONTROL         "Tree1",IDC_DIRTREE,"SysTreeView32",TVS_HASBUTTONS | 
+                    TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_SHOWSELALWAYS | 
+                    WS_BORDER | WS_TABSTOP,7,7,111,107
+    LISTBOX         IDC_DIRFILE,121,7,110,108,LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_MESH                BITMAP  DISCARDABLE     "bitmap1.bmp"
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041104b0"
+        BEGIN
+            VALUE "Comments", "alpha version\0"
+            VALUE "CompanyName", "T.Ueno\0"
+            VALUE "FileDescription", "Viewer Tool for PsPC\0"
+            VALUE "FileVersion", "1, 0, 0, 1\0"
+            VALUE "InternalName", "jzkiss\0"
+            VALUE "LegalCopyright", "Copyright (C) 1999\0"
+            VALUE "OriginalFilename", "JZKiss.exe\0"
+            VALUE "ProductName", "JINZO KISS\0"
+            VALUE "ProductVersion", "0.03\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x411, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_ACCEL ACCELERATORS DISCARDABLE 
+BEGIN
+    "0",            IDM_SET_0,              VIRTKEY, NOINVERT
+    "1",            IDM_SET_1,              VIRTKEY, NOINVERT
+    "2",            IDM_SET_2,              VIRTKEY, NOINVERT
+    "3",            IDM_SET_3,              VIRTKEY, NOINVERT
+    "4",            IDM_SET_4,              VIRTKEY, NOINVERT
+    "5",            IDM_SET_5,              VIRTKEY, NOINVERT
+    "6",            IDM_SET_6,              VIRTKEY, NOINVERT
+    "7",            IDM_SET_7,              VIRTKEY, NOINVERT
+    "8",            IDM_SET_8,              VIRTKEY, NOINVERT
+    "9",            IDM_SET_9,              VIRTKEY, NOINVERT
+    "O",            IDM_TREE,               VIRTKEY, NOINVERT
+    "V",            IDM_VIEW,               VIRTKEY, NOINVERT
+    VK_RETURN,      IDM_RETURN,             VIRTKEY, NOINVERT
+END
+
+#endif    // “ú–{Œê resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,52 @@
+--------------------構成: KISS - Win32 (WCE SH) Release--------------------
+Begining build with project "E:\MyPrograms\KISS\KISS.DSP", at root.
+Active configuration is Win32 (WCE SH) Application (based on Win32 (WCE SH) Application)
+
+Project's tools are:
+			"C/C++ Compiler for SH" with flags "/nologo /ML /W3 /O2 /D _WIN32_WCE=$(CEVersion) /D "$(CEConfigName)" /D "NDEBUG" /D "SHx" /D "SH3" /D "_SH3_" /D UNDER_CE=$(CEVersion) /D "UNICODE" /Fp"WCESHRel/KISS.pch" /YX /Fo"WCESHRel/" /c "
+			"Resource Compiler (RC)" with flags "/l 0x411 /r /fo"WCESHRel/resource.res" /d "SHx" /d "SH3" /d "_SH3_" /d UNDER_CE=$(CEVersion) /d _WIN32_WCE=$(CEVersion) /d "$(CEConfigName)" /d "UNICODE" /d "NDEBUG" "
+			"OLE ﾀｲﾌﾟ ﾗｲﾌﾞﾗﾘ Maker" with flags "/nologo /D "NDEBUG" /mktyplib203 /o NUL /win32 "
+			"Browser Database Maker" with flags "/o"WCESHRel/KISS.bsc" /NOLOGO "
+			"COFF Linker for SH" with flags "commctrl.lib coredll.lib /nologo /entry:"WinMainCRTStartup" /base:"0x00010000" /incremental:no /pdb:"WCESHRel/KISS.pdb" /machine:SH3 /out:"WCESHRel/KISS.exe" /subsystem:$(CESubsystem) "
+			"PFile Utility" with flags "COPY "
+			"ｶｽﾀﾑ ﾋﾞﾙﾄﾞ" with flags ""
+			"<Component 0xa>" with flags ""
+
+Creating command line "rc.exe /l 0x411 /r /fo"WCESHRel/resource.res" /d "SHx" /d "SH3" /d "_SH3_" /d UNDER_CE=200 /d _WIN32_WCE=200 /d "H/PC Ver. 2.00" /d "UNICODE" /d "NDEBUG" "E:\MyPrograms\KISS\resource.rc"" 
+Creating temp file "C:\TEMP\RSP5.tmp" with contents </nologo /ML /W3 /O2 /D _WIN32_WCE=200 /D "H/PC Ver. 2.00" /D "NDEBUG" /D "SHx" /D "SH3" /D "_SH3_" /D UNDER_CE=200 /D "UNICODE" /Fp"WCESHRel/KISS.pch" /YX /Fo"WCESHRel/" /c 
+"E:\MyPrograms\KISS\load.cpp"
+"E:\MyPrograms\KISS\main.cpp"
+>
+Creating command line "shcl.exe @C:\TEMP\RSP5.tmp" 
+Creating temp file "C:\TEMP\RSP6.tmp" with contents <commctrl.lib coredll.lib /nologo /entry:"WinMainCRTStartup" /base:"0x00010000" /incremental:no /pdb:"WCESHRel/KISS.pdb" /machine:SH3 /out:"WCESHRel/KISS.exe" /subsystem:windowsce,2.0 
+.\WCESHRel\calc.obj
+.\WCESHRel\draw_func.obj
+.\WCESHRel\load.obj
+.\WCESHRel\main.obj
+.\WCESHRel\resource.res>
+Creating command line "link.exe @C:\TEMP\RSP6.tmp" 
+ﾘｿｰｽをｺﾝﾊﾟｲﾙ中...
+ｺﾝﾊﾟｲﾙ中...
+load.cpp
+main.cpp
+ﾘﾝｸ中...
+Creating command line "pfile.exe COPY  .\WCESHRel\KISS.exe "WCE:KISS.exe"" 
+
+repllog.exe ('PC Link') で接続しています...
+接続が設立されました(ｱｸｼｮﾝ 2)。
+
+実行可能ﾌｧｲﾙのｻｲｽﾞを小さくするためにﾃﾞﾊﾞｯｸﾞ情報を削除しています...
+'.\WCESHRel\KISS.exe' を 'WCE:KISS.exe' へｺﾋﾟｰしています...
+'.\WCESHRel\KISS.exe' を 'WCE:KISS.exe' へｺﾋﾟｰしています...4096 bytes
+'.\WCESHRel\KISS.exe' を 'WCE:KISS.exe' へｺﾋﾟｰしています...8192 bytes
+'.\WCESHRel\KISS.exe' を 'WCE:KISS.exe' へｺﾋﾟｰしています...12288 bytes
+'.\WCESHRel\KISS.exe' を 'WCE:KISS.exe' へｺﾋﾟｰしています...16384 bytes
+'.\WCESHRel\KISS.exe' を 'WCE:KISS.exe' へｺﾋﾟｰしています...20480 bytes
+'.\WCESHRel\KISS.exe' を 'WCE:KISS.exe' へｺﾋﾟｰしています...24576 bytes
+'.\WCESHRel\KISS.exe' を 'WCE:KISS.exe' へｺﾋﾟｰしています...27648 bytes
+'.\WCESHRel\KISS.exe' を 'WCE:KISS.exe' へｺﾋﾟｰしています...完了。
+repllog.exe ('PC Link') を解除しています...完了
+
+
+
+KISS.exe - ｴﾗｰ 0、警告 0
